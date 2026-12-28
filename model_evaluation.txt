@@ -1,0 +1,6 @@
+Model: RandomForestRegressor
+Train/test split: 80/20
+Rows: 500 synthetic records
+MAE: 5.320
+R2: 0.779
+Note: Metrics are for synthetic educational data only.
